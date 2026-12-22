@@ -17,20 +17,27 @@
     <div class="bg-noise"></div>
   </div>
 
-  <header class="header" id="header">
-    <a class="logo" href="#inicio" aria-label="March by Hugo - Inicio">
-      <img src="img/logo.jpg" alt="Logo March by Hugo" />
-      <span class="logo-text">MARCH<em>BY HUGO</em></span>
-    </a>
+<header class="header" id="header">
+  <a class="logo" href="#inicio" aria-label="March by Hugo - Inicio">
+    <img src="img/logo.jpg" alt="Logo March by Hugo" />
+    <span class="logo-text">MARCH<em>BY HUGO</em></span>
+  </a>
+
+  <nav class="nav" id="nav">
+    <a href="#catalogo">Catálogo</a>
+    <a href="#drop">Drop del mes</a>
+    <a href="#faq">Preguntas</a>
+    <a class="nav-ig" href="https://www.instagram.com/h_p_m_a_r_c_h_b_y_h_u_g_o" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+
+  <div class="header-actions">
     <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
-    <nav class="nav" id="nav">
-      <a href="#catalogo">Catálogo</a>
-      <a href="#drop">Drop del mes</a>
-      <a href="#faq">Preguntas</a>
-      <a href="https://www.instagram.com/h_p_m_a_r_c_h_b_y_h_u_g_o" target="_blank" rel="noopener">Instagram</a>
-      <button class="cart-btn" id="cartBtn" type="button">Carrito <span class="cart-count" id="cartCount">0</span></button>
-    </nav>
-  </header>
+    <button class="cart-btn" id="cartBtn" type="button" aria-label="Abrir carrito">
+      <span class="cart-label">Carrito</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
 
   <main>
     <section class="hero" id="inicio">
@@ -285,7 +292,6 @@
       <div class="pay-data">
         Banco: <strong>BBVA</strong><br>
         Titular: <strong>Hugo March</strong><br>
-        <!-- CAMBIA AQUÍ TU CLABE -->
         CLABE interbancaria: <strong id="clabe">12345678910</strong><br>
         Concepto: <strong id="concept"></strong><br>
         Total: <strong id="payTotal"></strong>
